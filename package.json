@@ -1,0 +1,17 @@
+{
+  "name": "webinarnew",
+  "private": true,
+  "packageManager": "yarn@4.12.0",
+  "workspaces": [
+    "webinar"
+  ],
+  "scripts": {
+    "dev": "yarn workspace webinar dev",
+    "build": "yarn workspace webinar build",
+    "start": "yarn workspace webinar start",
+    "lint": "yarn workspace webinar lint",
+    "test": "yarn workspace webinar test",
+    "db:seed": "yarn workspace webinar db:seed",
+    "prisma": "yarn workspace webinar exec prisma"
+  }
+}
